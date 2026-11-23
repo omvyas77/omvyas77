@@ -22,7 +22,7 @@
 ## Selected work
 
 <p>
-  <a href="https://github.com/omvyas77/finhelm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/finhelm-dark.png"><img src="assets/finhelm-light.png" width="49%" alt="finhelm: answers questions about bank SEC filings with citations, or refuses. It refused 18 of the 19 questions with no answer in the filings, finds the evidence 74% of the time, refuses wrongly 12% of the time, and costs $0.03 a question. Python, FAISS, RAG, CI-gated evals, Docker."></picture></a>
+  <a href="https://github.com/omvyas77/finhelm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/finhelm-dark.png"><img src="assets/finhelm-light.png" width="49%" alt="finhelm: answers questions about bank SEC filings with citations, or refuses. It refused 18 of the 19 questions with no answer in the filings, retrieves 74% of the evidence passages (recall@16), refuses wrongly 12% of the time, and costs $0.03 a question. Python, FAISS, RAG, CI-gated evals, Docker."></picture></a>
   <a href="https://github.com/omvyas77/uplift"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/uplift-dark.png"><img src="assets/uplift-light.png" width="49%" alt="uplift: a 14M-row randomized test used as the answer key for causal methods. Propensity weighting on the randomized data biased the estimate by minus 91%. Best Qini 0.089, CUPAC cut variance 30.9%, and 3.6% of targeted users were ever shown an ad. dbt, DuckDB, LightGBM, EconML, FastAPI, Dagster."></picture></a>
 </p>
 <p>
