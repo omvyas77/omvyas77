@@ -62,4 +62,4 @@ A demo that has been idle takes about a minute to wake.
 
 ## Contact
 
-Reach me on [LinkedIn](https://www.linkedin.com/in/om-hitesh-vyas-97340a204/) or at [omvyas288@gmail.com](mailto:omvyas288@gmail.com).
+Reach me at [omvyas288@gmail.com](mailto:omvyas288@gmail.com).
